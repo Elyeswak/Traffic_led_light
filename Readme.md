@@ -2,9 +2,8 @@
 
 A microcontroller-based traffic light system using Arduino that simulates real-world traffic signal timing and sequencing. This project demonstrates **digital output control**, **sequential logic**, and **timing management** — fundamental concepts in automation and control systems engineering.
 
-![Project Photo](photos/traffic-light-setup.jpg)
 
-> ▶ [Watch demo video on YouTube](YOUR_YOUTUBE_LINK_HERE)
+> ▶ [Watch demo video on YouTube](https://youtube.com/shorts/wItLLY36NAw)
 
 ---
 
@@ -35,10 +34,7 @@ This project replicates a standard traffic light cycle using LEDs controlled by 
 
 ---
 
-## ⚡ Circuit Diagram
 
-<!-- Replace with your actual Tinkercad or Fritzing diagram -->
-![Circuit Diagram](diagrams/traffic-light-circuit.png)
 
 ### Wiring Summary
 
@@ -115,15 +111,6 @@ flowchart TD
 
 ---
 
-## 🔮 Possible Improvements
-
-- Add a **pedestrian crossing button** using a push button and interrupt handling
-- Implement **non-blocking timing** with `millis()` instead of `delay()`
-- Add a **second set of LEDs** for a cross-street intersection
-- Connect a **7-segment display** to show countdown timer
-- Implement **sensor-based adaptive timing** (longer green for busier direction)
-
----
 
 ## 🛠 Built With
 
@@ -137,13 +124,3 @@ flowchart TD
 ## 👤 Author
 
 **Elyes Kabous**
-- Software Engineer transitioning to Electrical & Electronic Engineering
-- Building hands-on electronics projects to bridge software and hardware skills
-- 📧 ilyes.kabous@gmail.com
-- 🔗 [GitHub Profile](https://github.com/YOUR_USERNAME)
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
