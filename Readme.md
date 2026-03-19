@@ -1,7 +1,7 @@
 # 🚦 Arduino Traffic Light Controller
 
-A microcontroller-based traffic light system using Arduino that simulates real-world traffic signal timing and sequencing. This project demonstrates **digital output control**, **sequential logic**, and **timing management** — fundamental concepts in automation and control systems engineering.
-
+A microcontroller-based traffic light system using Arduino that simulates real-world traffic signal timing and sequencing.
+I made this project to remember the basics of inputs outputs I studied in high school
 
 > ▶ [Watch demo video on YouTube](https://youtube.com/shorts/wItLLY36NAw)
 
@@ -106,9 +106,6 @@ flowchart TD
 - **Current limiting is essential**: Without the 220Ω resistors, the LEDs would draw excessive current from the Arduino pins (max 40mA per pin) and could damage both the LEDs and the microcontroller. I calculated the appropriate resistor value using Ohm's Law: R = (Vsupply - Vled) / Iled.
 
 - **State machine thinking**: Rather than writing messy nested if-statements, I structured the code as a sequential state machine — each state has a clear entry condition, action, and exit condition. This is the same design pattern used in **industrial PLC programming** and **automation control systems**.
-
-- **Timing considerations**: In a real traffic controller, `delay()` blocks the entire processor. Professional systems use **non-blocking timing** (like `millis()`) to allow the controller to handle multiple tasks simultaneously (e.g., pedestrian buttons, sensor inputs). This project helped me understand why real-time control systems avoid blocking operations.
-
 ---
 
 
@@ -117,10 +114,5 @@ flowchart TD
 - **Hardware**: Arduino Uno, LEDs, resistors, breadboard
 - **Software**: Arduino IDE
 - **Language**: C/C++ (Arduino framework)
-- **Circuit design**: Tinkercad Circuits
 
 ---
-
-## 👤 Author
-
-**Elyes Kabous**
